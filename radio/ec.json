@@ -1,1 +1,3996 @@
-{}
+{
+  "schema_version": 1,
+  "catalog_id": "astro-radio-ec",
+  "catalog_url": "https://tonnyec.github.io/radio/ec.json",
+  "country_code": "EC",
+  "station_count": 132,
+  "stations": [
+    {
+      "id": "ec-rpm-2025-0602",
+      "name": "La Ex FM (Cuenca)",
+      "registered_name": "LAEXFM 100.1",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Azuay",
+      "canton": "Cuenca",
+      "city": "Cuenca",
+      "dial": "100.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://smartstreamec.com/8016/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 112,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/la-ex-fm-cuenca-f47b606198cd.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/la-ex-fm-cuenca",
+      "notes": "La Ex FM y LAEXFM comparten marca, dial y sede."
+    },
+    {
+      "id": "ec-rpm-2025-0570",
+      "name": "Cosmos (Cuenca)",
+      "registered_name": "RADIO COSMOS",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Azuay",
+      "canton": "Cuenca",
+      "city": "Cuenca",
+      "dial": "97.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://dattavolt.com:8102/Cosmos",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://cosmosir.net/index.html",
+      "logo_url": "https://radios.ec/logos/cosmos-cuenca-7900a788b299.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/cosmos-cuenca",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0309",
+      "name": "Radio K1",
+      "registered_name": "RADIO K1",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Azuay",
+      "canton": "Cuenca",
+      "city": "Cuenca",
+      "dial": "92.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://stream.radiok1.com/radiok1",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 96,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-k1-4c44fd4da78e.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-k1",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0314",
+      "name": "Sonoonda Internacional",
+      "registered_name": "RADIO SONOONDA INTERNACIONAL",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Azuay",
+      "canton": "Cuenca",
+      "city": "Cuenca",
+      "dial": "960 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 960.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://streamtotal.net/proxy/radiosonoonda/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiosonoondainternacional.com/",
+      "logo_url": "https://radios.ec/logos/sonoonda-internacional-4b4980d10988.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/sonoonda-internacional",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0372",
+      "name": "Visión FM",
+      "registered_name": "RADIO VISION CUENCA 106.1 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Azuay",
+      "canton": "Cuenca",
+      "city": "Cuenca",
+      "dial": "106.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://dattavolt.com:8200/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/vision-fm-5eee4797d8b4.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/vision-fm",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0308",
+      "name": "W Radio Ecuador",
+      "registered_name": "W RADIO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Azuay",
+      "canton": "Cuenca",
+      "city": "Cuenca",
+      "dial": "90.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://stream.wradio.com.ec/radiow",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 96,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/w-radio-ecuador-da247bf0ceaa.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/w-radio-ecuador",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0571",
+      "name": "La Farra Estación",
+      "registered_name": "LA FARRA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Azuay",
+      "canton": "Gualaceo",
+      "city": "Gualaceo",
+      "dial": "103.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radiohdstreaming.com/radio/8180/farra",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/la-farra-estacion-f90ff825f518.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/la-farra-estacion",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0479",
+      "name": "Radio Cóndor Susudel",
+      "registered_name": "RADIO CONDOR 107.7",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Azuay",
+      "canton": "Oña",
+      "city": "Oña",
+      "dial": "107.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://accplus.tecnohost.ec:8012/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 96,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-condor-susudel-674c5bf71e76.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-condor-susudel",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0548",
+      "name": "Cbradio",
+      "registered_name": "CBRADIO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Azuay",
+      "canton": "Paute",
+      "city": "Paute",
+      "dial": "106.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://as100.globalhost1.com:8188/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/cbradio-c52746fac7b4.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/cbradio",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0256",
+      "name": "Radio Guaranda FM",
+      "registered_name": "GUARANDA  FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Bolívar",
+      "canton": "Guaranda",
+      "city": "Guaranda",
+      "dial": "101.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://grupomundodigital.com:8775/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-guaranda-fm-4a253d3daa2b.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-guaranda-fm",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0134",
+      "name": "Radio Altura",
+      "registered_name": "RADIO ALTURA 93.5 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Bolívar",
+      "canton": "Guaranda",
+      "city": "Guaranda",
+      "dial": "93.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://stream.zeno.fm/8mhlb5qojuktv",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-altura-08c9632166c1.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-altura",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0373",
+      "name": "Radio Matiavi (Guaranda)",
+      "registered_name": "RADIO MATIAVI",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Bolívar",
+      "canton": "Guaranda",
+      "city": "Guaranda",
+      "dial": "96.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 96.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://grupomundodigital.com:8512/matiavihd",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.radiomatiavi.com/",
+      "logo_url": "https://radios.ec/logos/radio-matiavi-guaranda-da092561e37b.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-matiavi-guaranda",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0353",
+      "name": "Spazio (San Miguel)",
+      "registered_name": "RADIO SPAZIO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Bolívar",
+      "canton": "San Miguel",
+      "city": "San Miguel",
+      "dial": "104.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://grupomundodigital.com:9001/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiospaziofm.com/",
+      "logo_url": "https://radios.ec/logos/spazio-san-miguel-620edaed860f.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/spazio-san-miguel",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0375",
+      "name": "Radio Súper S (Azogues)",
+      "registered_name": "RADIO SUPER S",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Cañar",
+      "canton": "Azogues",
+      "city": "Azogues",
+      "dial": "90.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://usa3.lhdserver.es:8149/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 320,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiosupers.com/",
+      "logo_url": "https://radios.ec/logos/radio-super-s-azogues-83a36203822e.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-super-s-azogues",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0421",
+      "name": "97.7 FM Radiante",
+      "registered_name": "RADIANTE FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Cañar",
+      "canton": "Biblián",
+      "city": "Biblián",
+      "dial": "97.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://aacplus.rstreaminghd.com:7045/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 256,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.radiante977.com/",
+      "logo_url": "https://radios.ec/logos/97-7-fm-radiante-c75630e2a950.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/97-7-fm-radiante",
+      "notes": "La 97.7 tiene matriz que sirve a Biblián; la marca también se presenta como Cuenca."
+    },
+    {
+      "id": "ec-rpm-2025-0643",
+      "name": "La voz del Tambo",
+      "registered_name": "LA VOZ DEL TAMBO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Cañar",
+      "canton": "El Tambo",
+      "city": "El Tambo",
+      "dial": "89.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://server.efrasystem.com:7068/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.radiolavozdeltambo893fm.com/",
+      "logo_url": "https://radios.ec/logos/la-voz-del-tambo-4f841dbe9559.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/la-voz-del-tambo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0190",
+      "name": "Radio América Estéreo (Tulcán)",
+      "registered_name": "RADIO AMERICA TULCAN",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Carchi",
+      "canton": "Tulcán",
+      "city": "Tulcán",
+      "dial": "89.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:9104/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 40,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.americaestereo.com/",
+      "logo_url": "https://radios.ec/logos/radio-america-estereo-tulcan-4f2d778ddaa6.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-america-estereo-tulcan",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0127",
+      "name": "Radio Tulcán FM",
+      "registered_name": "RADIO TULCAN FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Carchi",
+      "canton": "Tulcán",
+      "city": "Tulcán",
+      "dial": "94.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://ss.ecuastreamhd.com:8172/TulcanFM",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 96,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiotulcanfm.com",
+      "logo_url": "https://radios.ec/logos/radio-tulcan-fm-aa072e465b84.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-tulcan-fm",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0388",
+      "name": "Radio Silveria Stereo",
+      "registered_name": "RADIO SILVERIA STEREO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Alausí",
+      "city": "Alausí",
+      "dial": "106.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://server7.hostradios.com:7005/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-silveria-stereo-f5ea4fd2c0dc.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-silveria-stereo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0449",
+      "name": "El Buen Sembrador (San Guisel Alto)",
+      "registered_name": "RADIO EL BUEN SEMBRADOR",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Colta",
+      "city": "San Guisel Alto",
+      "dial": "100.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://ecuamedios.net:10994/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radioelbuensembrador.webnode.es/",
+      "logo_url": "https://radios.ec/logos/el-buen-sembrador-san-guisel-alto-c41a45d02473.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/el-buen-sembrador-san-guisel-alto",
+      "notes": "El stream y la emisora se identifican como 100.1 FM; la ficha de Radios.ec dice 98.1."
+    },
+    {
+      "id": "ec-rpm-2025-0298",
+      "name": "Radio Primavera FM",
+      "registered_name": "RADIO PRIMAVERA FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Pallatanga",
+      "city": "Pallatanga",
+      "dial": null,
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://s3.free-shoutcast.com/stream/18434/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-primavera-fm-1f4ad3acd1ae.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-primavera-fm",
+      "notes": "El reproductor del sitio oficial de Pallatanga usa el mismo servidor y el mismo identificador 18434; 98.1 es el dial histórico."
+    },
+    {
+      "id": "ec-rpm-2025-0476",
+      "name": "Radio La Voz de Aiiech (Ríobamba)",
+      "registered_name": "LA VOZ DE AIIECH",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Riobamba",
+      "city": "Riobamba",
+      "dial": "101.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://server7.hostradios.com/8292/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://lavozdeaiiech.org.ec/",
+      "logo_url": "https://radios.ec/logos/radio-la-voz-de-aiiech-riobamba-7e884209dff2.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-la-voz-de-aiiech-riobamba",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0310",
+      "name": "Mundial",
+      "registered_name": "MUNDIAL FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Riobamba",
+      "city": "Riobamba",
+      "dial": "96.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 96.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://server.efrasystem.com:7060/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 192,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.mundialfmriobamba.com",
+      "logo_url": "https://radios.ec/logos/mundial-d32026907c40.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/mundial",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0487",
+      "name": "La Oficial",
+      "registered_name": "PURUWA  - LA OFICIAL",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Riobamba",
+      "city": "Riobamba",
+      "dial": "94.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radiostreaming.pro/8138/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 320,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/la-oficial-c6b1c27670b9.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/la-oficial",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0246",
+      "name": "Radio Futura FM",
+      "registered_name": "RADIO FUTURA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Riobamba",
+      "city": "Riobamba",
+      "dial": "104.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://server.efrasystem.com:7014/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 112,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.radiofutura-fm.com",
+      "logo_url": "https://radios.ec/logos/radio-futura-fm-8792fc2ac8f4.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-futura-fm",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0344",
+      "name": "MG Radio Hola (Ríobamba)",
+      "registered_name": "RADIO HOLA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Riobamba",
+      "city": "Riobamba",
+      "dial": "98.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streaming.teklabs.org:8020/radio.mp3",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://mgradiohola.com.ec/",
+      "logo_url": "https://radios.ec/logos/mg-radio-hola-riobamba-43b3af89a94c.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/mg-radio-hola-riobamba",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0693",
+      "name": "Oxígeno FM (Riobamba)",
+      "registered_name": "RADIO OXYGENO 102.1 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Riobamba",
+      "city": "Riobamba",
+      "dial": "102.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streaming.teklabs.org:8050/radio.mp3",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiooxigeno.ec",
+      "logo_url": "https://radios.ec/logos/oxigeno-fm-riobamba-71964d0c144a.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/oxigeno-fm-riobamba",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0130",
+      "name": "Stereo Familiar (Ríobamba)",
+      "registered_name": "RADIO STEREO FAMILIAR 107.3",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Riobamba",
+      "city": "Riobamba",
+      "dial": "107.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streaming.teklabs.org:8010/radio.mp3",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/stereo-familiar-riobamba-d1659b3a4ed1.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/stereo-familiar-riobamba",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0114",
+      "name": "Radio Ternura FM",
+      "registered_name": "RADIO TERNURA FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Riobamba",
+      "city": "Riobamba",
+      "dial": "101.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://cast2.my-control-panel.com/proxy/radiote4/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-ternura-fm-7e45dd731c64.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-ternura-fm",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0184",
+      "name": "Radio Tricolor FM (Ríobamba)",
+      "registered_name": "RADIO TRICOLOR FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Riobamba",
+      "city": "Riobamba",
+      "dial": "97.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://server.efrasystem.com:7086/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.radiotricolor-fm.com/",
+      "logo_url": "https://radios.ec/logos/radio-tricolor-fm-riobamba-e60f23f9bf05.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-tricolor-fm-riobamba",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0619",
+      "name": "Los 40 Río",
+      "registered_name": "RIO FM 95.7",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Riobamba",
+      "city": "Riobamba",
+      "dial": "95.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://cast.uncuartocomunicacion.com:8010/riofm_hd",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/los-40-rio-02867f906638.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/los-40-rio",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0705",
+      "name": "Stereo Buenas Nuevas",
+      "registered_name": "STEREO BUENAS NUEVAS 95.3 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Chimborazo",
+      "canton": "Riobamba",
+      "city": "Riobamba",
+      "dial": "95.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://ecuamedios.net:10993/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 48,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.stereobuenasnuevas.com/",
+      "logo_url": "https://radios.ec/logos/stereo-buenas-nuevas-919e44dd9145.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/stereo-buenas-nuevas",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0333",
+      "name": "Radio Color Stereo (Cotopaxi)",
+      "registered_name": "RADIO COLOR STEREO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Cotopaxi",
+      "canton": "Latacunga",
+      "city": "Latacunga",
+      "dial": "105.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://rr5100.globalhost1.com/8130/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://colorstereo1053.com/",
+      "logo_url": "https://radios.ec/logos/radio-color-stereo-cotopaxi-29b145d5db8b.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-color-stereo-cotopaxi",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0384",
+      "name": "Radio Cotopaxi",
+      "registered_name": "RADIO COTOPAXI",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Cotopaxi",
+      "canton": "Latacunga",
+      "city": "Latacunga",
+      "dial": "106.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://audio.avmedia.dev/8832/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://cotopaxi.gob.ec/",
+      "logo_url": "https://radios.ec/logos/radio-cotopaxi-989e336e956b.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-cotopaxi",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0273",
+      "name": "Radio Latacunga",
+      "registered_name": "RADIO LATACUNGA FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Cotopaxi",
+      "canton": "Latacunga",
+      "city": "Latacunga",
+      "dial": "102.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://aler.org:8445/FMlatacunga",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-latacunga-12316d09aff0.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-latacunga",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0543",
+      "name": "Radio Latina",
+      "registered_name": "RADIO LATINA 90.1 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Cotopaxi",
+      "canton": "Latacunga",
+      "city": "Latacunga",
+      "dial": "90.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://stream.zeno.fm/wd99y0qm4qgvv",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-latina-e9225c0a0443.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-latina",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0461",
+      "name": "Radio Estéreo San Miguel",
+      "registered_name": "ESTEREO SAN MIGUEL",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Cotopaxi",
+      "canton": "Salcedo",
+      "city": "Salcedo",
+      "dial": "95.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://sonicpanel.totalstreaming.net:8032/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-estereo-san-miguel-b347823767eb.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-estereo-san-miguel",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0366",
+      "name": "Radio Stereo Saquisilí",
+      "registered_name": "SAQUISILI FM STEREO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Cotopaxi",
+      "canton": "Saquisilí",
+      "city": "Saquisilí",
+      "dial": "99.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://securestream.radioshd.info:7013/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-stereo-saquisili-e887aa69839c.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-stereo-saquisili",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0565",
+      "name": "Radio Lluvia",
+      "registered_name": "LLUVIA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "El Oro",
+      "canton": "Piñas",
+      "city": "Piñas",
+      "dial": "97.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:7010/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-lluvia-0cd3466a5338.png",
+      "genres": [
+        "Música Latina",
+        "Tropical"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-lluvia",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0597",
+      "name": "Radio Uno 94.3 FM",
+      "registered_name": "RADIO UNO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "El Oro",
+      "canton": "Santa Rosa",
+      "city": "Santa Rosa",
+      "dial": "94.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://cast.uncuartocomunicacion.com/listen/radiouno/radiouno",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 192,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-uno-94-3-fm-f970a140b9b5.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-uno-94-3-fm",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0550",
+      "name": "Radio Fuego",
+      "registered_name": "HM RADIO FUEGO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "El Oro",
+      "canton": "Zaruma",
+      "city": "Zaruma",
+      "dial": "99.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://rr5100.globalhost1.com/8088/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 192,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://hmradiofuego.com/portal/",
+      "logo_url": "https://radios.ec/logos/radio-fuego-59315-c9469568f96e.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-fuego-59315",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0502",
+      "name": "Radio Negra Latina",
+      "registered_name": "RADIO NEGRA LATINA FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Esmeraldas",
+      "canton": "San Lorenzo",
+      "city": "San Lorenzo",
+      "dial": null,
+      "frequencies": [],
+      "stream_url": "https://panel.marcelotorres.live/listen/negralatina/radio.mp3",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-negra-latina-712e8894e0c5.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-negra-latina",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0685",
+      "name": "Radio Santa Cruz",
+      "registered_name": "RADIO SANTA CRUZ",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Galápagos",
+      "canton": "Santa Cruz",
+      "city": null,
+      "dial": "88.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:8007/radiosantacruz",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiosantacruzfm.com/",
+      "logo_url": "https://radios.ec/logos/radio-santa-cruz-b1a24637cc80.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-santa-cruz",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0612",
+      "name": "Radio Burbuja",
+      "registered_name": "BURBUJA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Balzar",
+      "city": "Balzar",
+      "dial": "89.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://stream.zeno.fm/v72pumfyxvqvv",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-burbuja-6002ea39d4bc.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-burbuja",
+      "notes": "El sitio de Radio Burbuja usa exactamente esta URL aunque el servidor anuncia Radio Super Romantica."
+    },
+    {
+      "id": "ec-rpm-2025-0180",
+      "name": "KCH Radio",
+      "registered_name": "KCH FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "90.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:7075/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/kch-radio-7ee04119f6d3.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/kch-radio",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0335",
+      "name": "Radio Morena (Guayaquil)",
+      "registered_name": "MORENA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "640 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 640.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://audiostreampro.gethostmonkey.com/morenastream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-morena-guayaquil-30e402d31cd3.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-morena-guayaquil",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0115",
+      "name": "América Estéreo (Guayaquil)",
+      "registered_name": "RADIO AMERICA GUAYAQUIL",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "93.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:9101/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/america-estereo-guayaquil-d1c8d6aa90e8.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/america-estereo-guayaquil",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0135",
+      "name": "Atalaya Guayaquil",
+      "registered_name": "RADIO ATALAYA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "680 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 680.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://s2.free-shoutcast.com/stream/18082",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 96,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radioatalaya.net/",
+      "logo_url": "https://radios.ec/logos/atalaya-a3a553c7e21e.png",
+      "genres": [
+        "Deportes",
+        "Noticias"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/atalaya",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0163",
+      "name": "Radio Centro",
+      "registered_name": "RADIO CENTRO 101.3 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "101.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://audiostreampro.gethostmonkey.com/centrostream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiocentro.com.ec/",
+      "logo_url": "https://radios.ec/logos/radio-centro-fb88a833f8f1.png",
+      "genres": [
+        "Noticias"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-centro",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0272",
+      "name": "Radio City",
+      "registered_name": "RADIO CITY",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": null,
+      "frequencies": [],
+      "stream_url": "https://rr5100.globalhost1.com/8186/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://WWW.radiocity.com.ec",
+      "logo_url": "https://radios.ec/logos/radio-city-bee59626adb2.png",
+      "genres": [
+        "Rock"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-city",
+      "notes": "Se excluyó el stream City FM Ecuador de Zeno y se usó otra señal que publica la ficha de Radio City Guayaquil."
+    },
+    {
+      "id": "ec-rpm-2025-0673",
+      "name": "Radio Cristal",
+      "registered_name": "RADIO CRISTAL",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "870 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 870.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://radiocristal.makrodigital.com/stream/radiocristal",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 40,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-cristal-0f5c69165f0b.png",
+      "genres": [
+        "Pop"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-cristal",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0360",
+      "name": "Radio Ecuantena AM (Guayaquil)",
+      "registered_name": "RADIO ECUANTENA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "1030 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 1030.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://online.radioecuantena.com:8443/transmision.mp3",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radioecuantena.com",
+      "logo_url": "https://radios.ec/logos/radio-ecuantena-am-guayaquil-d4289c95a5f6.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-ecuantena-am-guayaquil",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0339",
+      "name": "Radio Estrella (Guayaquil)",
+      "registered_name": "RADIO ESTRELLA 92.1 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "92.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://cast5.my-control-panel.com/proxy/estrella/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-estrella-guayaquil-2a2a320b22a4.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-estrella-guayaquil",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0337",
+      "name": "Radio Fuego 106.5 FM Guayaquil",
+      "registered_name": "RADIO FUEGO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "106.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:8005/radiofuego",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-fuego-d61504175b93.png",
+      "genres": [
+        "Baladas",
+        "Romántica"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-fuego",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0595",
+      "name": "Radio Hit FM",
+      "registered_name": "RADIO HIT 101.7 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "101.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://dattavolt.com:8398/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-hit-fm-095d1fabfee6.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-hit-fm",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0245",
+      "name": "i99 Radio 98.9 FM Guayaquil",
+      "registered_name": "RADIO IMPACTO FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "98.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://rr5100.globalhost1.com/8180/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/i99-radio-98-9-fm-guayaquil-e7d6076459bc.png",
+      "genres": [
+        "Pop",
+        "Música Latina",
+        "Urbano"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/i99-radio-98-9-fm-guayaquil",
+      "notes": "i99 y Radio Impacto FM comparten el dominio publicado en el RPM de junio."
+    },
+    {
+      "id": "ec-rpm-2025-0140",
+      "name": "Punto Rojo",
+      "registered_name": "RADIO PUNTO ROJO FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "89.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:9086/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/punto-rojo-5dd77d92b336.png",
+      "genres": [
+        "Pop"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/punto-rojo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0326",
+      "name": "Radio R",
+      "registered_name": "RADIO R",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "98.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 98.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://audiostreampro.gethostmonkey.com/radiorstream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-r-bafd26954b23.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-r",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0147",
+      "name": "Radio Sucre 700 AM Guayaquil",
+      "registered_name": "RADIO SUCRE",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "700 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 700.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net/stream/radiosucre700am",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 24,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiosucre.com.ec/",
+      "logo_url": "https://radios.ec/logos/radio-sucre-700am-116d8d2361ac.png",
+      "genres": [
+        "Deportes",
+        "Noticias"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-sucre-700am",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0080",
+      "name": "Radio Universal (Guayaquil)",
+      "registered_name": "RADIO UNIVERSAL",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "1080 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 1080.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:8052/radiosistema2",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-universal-guayaquil-e27361016424.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-universal-guayaquil",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0149",
+      "name": "Radio Romance",
+      "registered_name": "ROMANCE FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "city": "Guayaquil",
+      "dial": "90.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:9090//stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.radioromance.com/",
+      "logo_url": "https://radios.ec/logos/radio-romance-0533e63e5824.png",
+      "genres": [
+        "Baladas"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-romance",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0408",
+      "name": "Radio Sonido X",
+      "registered_name": "SONIDO X",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Naranjito",
+      "city": "Naranjito",
+      "dial": "87.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 87.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://cast5.my-control-panel.com/proxy/sonidox/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.radiosonidox.com/",
+      "logo_url": "https://radios.ec/logos/radio-sonido-x-5633df7076b9.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-sonido-x",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0303",
+      "name": "Radio Antena 3",
+      "registered_name": "ANTENA TRES",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Samborondón",
+      "city": "Samborondón",
+      "dial": "91.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 91.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radioantena3.makrodigital.com:8170/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-antena-3o-dd0db294c241.png",
+      "genres": [
+        "Pop",
+        "Urbano",
+        "Baladas"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-antena-3o",
+      "notes": "La ruta identifica Radio Antena 3. El RPM lista además Antena Península con frecuencia coincidente; se conservan como registros distintos."
+    },
+    {
+      "id": "ec-rpm-2025-0289",
+      "name": "WQ Radio 102.1 FM Guayaquil",
+      "registered_name": "WQ RADIO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Guayas",
+      "canton": "Samborondón",
+      "city": "Samborondón",
+      "dial": "102.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:8163/wqradio",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/wq-radio-102-1-fm-730c6809b796.png",
+      "genres": [
+        "Pop",
+        "Música Latina",
+        "Tropical",
+        "Urbano"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/wq-radio-102-1-fm",
+      "notes": "WQ Radio 102.1 cubre Guayaquil desde el área de Samborondón."
+    },
+    {
+      "id": "ec-rpm-2025-0292",
+      "name": "Emisoras Gran Colombia",
+      "registered_name": "EMISORAS GRAN COLOMBIA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Imbabura",
+      "canton": "Ibarra",
+      "city": "Ibarra",
+      "dial": "107.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://ic2.streaminglatam.com:8080/grancolombia",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/emisoras-gran-colombia-4ed878e94d14.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/emisoras-gran-colombia",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0154",
+      "name": "La Naranja FM (Ibarra)",
+      "registered_name": "EXA - LA NARANJA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Imbabura",
+      "canton": "Ibarra",
+      "city": "Ibarra",
+      "dial": "93.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.com/stream/lanaranja",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 56,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/la-naranja-fm-ibarra-287246070ea7.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/la-naranja-fm-ibarra",
+      "notes": "El registro usa la marca anterior EXA - La Naranja."
+    },
+    {
+      "id": "ec-rpm-2025-0208",
+      "name": "Radio Alborada (Ibarra)",
+      "registered_name": "RADIO ALBORADA 90.3",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Imbabura",
+      "canton": "Ibarra",
+      "city": "Ibarra",
+      "dial": "90.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radios.prodsis.com/listen/radio_alborada/radio.mp3",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-alborada-ibarra-1d2ff22df337.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-alborada-ibarra",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0189",
+      "name": "América Estéreo (Ibarra)",
+      "registered_name": "RADIO AMERICA IBARRA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Imbabura",
+      "canton": "Ibarra",
+      "city": "Ibarra",
+      "dial": "89.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:9103/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 40,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.americaestereo.com/",
+      "logo_url": "https://radios.ec/logos/america-estereo-ibarra-12eb7aec9ef9.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/america-estereo-ibarra",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0213",
+      "name": "Radio Vocu",
+      "registered_name": "RADIO VOCU FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Imbabura",
+      "canton": "Ibarra",
+      "city": "Ibarra",
+      "dial": "102.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radio.megahostec.com/listen/radio_vocu/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiovocu.com/",
+      "logo_url": "https://radios.ec/logos/radio-vocu-ceeb3692dbdf.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-vocu",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0331",
+      "name": "Radio Armonía 94.3 FM",
+      "registered_name": "ARMONIA  94.3 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Imbabura",
+      "canton": "Otavalo",
+      "city": "Otavalo",
+      "dial": "94.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://stream.zeno.fm/ubxr5nztu4zuv",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 192,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://cdn.radoxo.com/images/ecuador/radio-armonia-otavalo.webp?v=1791194402",
+      "genres": [
+        "Romántica",
+        "Éxitos",
+        "Tropical"
+      ],
+      "language": "es",
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/armonia-fm-tulcan",
+      "notes": "El stream se identifica como Armonía 94.3 FM de Otavalo. Radios.ec lo tiene en la ficha de Tulcán 98.1."
+    },
+    {
+      "id": "ec-rpm-2025-0139",
+      "name": "Radio Iluman (Otavalo)",
+      "registered_name": "RADIO ILUMAN",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Imbabura",
+      "canton": "Otavalo",
+      "city": "Otavalo",
+      "dial": "106.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:9016/radioiluman",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 192,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-iluman-otavalo-134dfc3106d0.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-iluman-otavalo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0618",
+      "name": "Radio Cariamanga",
+      "registered_name": "RADIO CARIAMANGA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Calvas",
+      "city": "Cariamanga",
+      "dial": "980 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 980.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://sonic.streamseguro.com:8138/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 112,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-cariamanga-6ac44db1d1f6.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-cariamanga",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0551",
+      "name": "Ecuasur FM Radio (Loja)",
+      "registered_name": "RADIO ECUASUR",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Calvas",
+      "city": "Cariamanga",
+      "dial": "102.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://stream.hospedandosites.com.br:8092/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 96,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/ecuasur-fm-radio-loja-da1bb104da32.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/ecuasur-fm-radio-loja",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0462",
+      "name": "Radio Cañaveral",
+      "registered_name": "CAÑAVERAL FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Catamayo",
+      "city": "Catamayo",
+      "dial": "96.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 96.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://sonic.streamseguro.com/8054/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 112,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-canaveral-7f21f810bc7b.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-canaveral",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0207",
+      "name": "Radio Boquerón (Catamayo)",
+      "registered_name": "RADIO BOQUERON 93.7 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Catamayo",
+      "city": "Catamayo",
+      "dial": "93.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://stream.hospedandosites.com.br:8038/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-boqueron-catamayo-7245402100be.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-boqueron-catamayo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0417",
+      "name": "Radio WG Milenio (Catamayo)",
+      "registered_name": "RADIO WG MILENIO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Catamayo",
+      "city": "Catamayo",
+      "dial": "92.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://sonic.streamseguro.com/8122/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 112,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-wg-milenio-catamayo-aed038f4dadb.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-wg-milenio-catamayo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0668",
+      "name": "Kocodrilo Radio",
+      "registered_name": "KOCODRILO RADIO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Loja",
+      "city": "Loja",
+      "dial": "104.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streaming.radioestacion4.com:8082/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 96,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.kocodrilo.com/cgi-sys/suspendedpage.cgi",
+      "logo_url": "https://radios.ec/logos/kocodrilo-radio-0124e647546b.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/kocodrilo-radio",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0293",
+      "name": "Radio Latidos",
+      "registered_name": "LATIDOS FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Loja",
+      "city": "Loja",
+      "dial": "89.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://sonic.streamseguro.com:8060/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-latidos-f8cb9843dfa2.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-latidos",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0181",
+      "name": "Radio La Hechicera 88.9 FM Loja",
+      "registered_name": "RADIO LA HECHICERA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Loja",
+      "city": "Loja",
+      "dial": "88.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://stream.zeno.fm/ak78fqht0v8uv",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-hechicera-loja-1ff88e75ade9.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-hechicera-loja",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0365",
+      "name": "Radio Loja",
+      "registered_name": "RADIO LOJA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Loja",
+      "city": "Loja",
+      "dial": "97.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streaming.radioestacion4.com:8120/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-loja-0cb88e37e389.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-loja",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0082",
+      "name": "Radio Ondas de Esperanza (Loja)",
+      "registered_name": "RADIO ONDAS DE ESPERANZA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Loja",
+      "city": "Loja",
+      "dial": "94.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://eu1.fastcast4u.com/proxy/oeradio?mp=/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://oeradio.org/",
+      "logo_url": "https://radios.ec/logos/radio-ondas-de-esperanza-loja-b5a13b568921.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-ondas-de-esperanza-loja",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0454",
+      "name": "Radio Poder",
+      "registered_name": "SONICA PODER",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Loja",
+      "city": "Loja",
+      "dial": "95.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:7044/radiopoder",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-poder-f4ae198ea8b2.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-poder",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0222",
+      "name": "Radio Stereo Macará",
+      "registered_name": "RADIO STEREO MACARÁ",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Macará",
+      "city": "Macará",
+      "dial": "104.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://sonic.streamseguro.com/8160/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 96,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-stereo-macara-7535e1acbb73.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-stereo-macara",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0677",
+      "name": "Radio Frontera Sur (Saraguro)",
+      "registered_name": "RADIO FRONTERA SUR 91.7 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Loja",
+      "canton": "Saraguro",
+      "city": "Saraguro",
+      "dial": "91.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 91.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radiohdstreaming.com/radio/8220/frontera",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiofronterasur.com/",
+      "logo_url": "https://radios.ec/logos/radio-frontera-sur-saraguro-8e95df8b8fb8.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-frontera-sur-saraguro",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0683",
+      "name": "Radio Libre",
+      "registered_name": "LIBRE 93.9 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Los Ríos",
+      "canton": "Babahoyo",
+      "city": "Babahoyo",
+      "dial": "93.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 93.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://cloudstream2036.conectarhosting.com/8146/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-libre-614e4827d11f.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-libre",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0325",
+      "name": "Radio Fluminense FM (Babahoyo)",
+      "registered_name": "RADIO FLUMINENSE",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Los Ríos",
+      "canton": "Babahoyo",
+      "city": "Babahoyo",
+      "dial": "101.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://mediastreamm.com/8178/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiofluminensefm.com/",
+      "logo_url": "https://radios.ec/logos/radio-fluminense-fm-babahoyo-85b15bc7b6e7.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-fluminense-fm-babahoyo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0658",
+      "name": "Radio Ondas del Río",
+      "registered_name": "ONDAS DEL RIO FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Los Ríos",
+      "canton": "Quevedo",
+      "city": "Quevedo",
+      "dial": "105.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://c13.radioboss.fm:8648/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-ondas-del-rio-f4950d2a7cd7.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-ondas-del-rio",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0659",
+      "name": "Radio Rey",
+      "registered_name": "STEREO REY",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Los Ríos",
+      "canton": "Quevedo",
+      "city": "Quevedo",
+      "dial": "96.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 96.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://uk3freenew.listen2myradio.com/stream.mp3?ipport=78.129.150.207_15620",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-rey-4a8ad403680c.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-rey",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0675",
+      "name": "Radio Viva (Quevedo)",
+      "registered_name": "VIVA FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Los Ríos",
+      "canton": "Quevedo",
+      "city": "Quevedo",
+      "dial": "91.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 91.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:8132/radioviva",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-viva-quevedo-63e0d019e17d.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-viva-quevedo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0088",
+      "name": "Eco FM (El Carmen)",
+      "registered_name": "ECO FM 88.1",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Manabí",
+      "canton": "El Carmen",
+      "city": "El Carmen",
+      "dial": "88.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://grupomundodigital.com:8598/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 192,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/eco-fm-el-carmen-f4bde71639b9.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/eco-fm-el-carmen",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0448",
+      "name": "Radio Contacto",
+      "registered_name": "RADIO CONTACTO 1080 AM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Manabí",
+      "canton": "Manta",
+      "city": "Manta",
+      "dial": "1080 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 1080.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://online.radiocontacto1080am.net/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-contacto-43d18d70e1c4.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-contacto",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0230",
+      "name": "Radio Marejada (Manta)",
+      "registered_name": "RADIO MAREJADA FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Manabí",
+      "canton": "Manta",
+      "city": "Manta",
+      "dial": "100.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://sonicpanel.zonaradio.net:7041/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 126,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiomarejada.com/",
+      "logo_url": "https://radios.ec/logos/radio-marejada-manta-e2d694d76bd7.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-marejada-manta",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0083",
+      "name": "Radio Visión Manabí",
+      "registered_name": "RADIO VISION MANTA-MANABI",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Manabí",
+      "canton": "Manta",
+      "city": "Manta",
+      "dial": "650 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 650.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://cast6.asurahosting.com/proxy/mariodeg/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 224,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-vision-manabi-bfb135cadb11.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-vision-manabi",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0270",
+      "name": "La Nueva Capital (Portoviejo)",
+      "registered_name": "RADIO CAPITAL",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Manabí",
+      "canton": "Portoviejo",
+      "city": "Portoviejo",
+      "dial": "105.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:8010/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/la-nueva-capital-portoviejo-d47d07b5bb53.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/la-nueva-capital-portoviejo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0297",
+      "name": "Radio Farra",
+      "registered_name": "RADIO FARRA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Manabí",
+      "canton": "Portoviejo",
+      "city": "Portoviejo",
+      "dial": "95.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 95.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://usa14.fastcast4u.com/proxy/radiofarrafm?mp=/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 96,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiofarrafm.com/",
+      "logo_url": "https://radios.ec/logos/radio-farra-3d8a5ec827a6.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-farra",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0363",
+      "name": "Radio Scandalo (Portoviejo)",
+      "registered_name": "RADIO SCANDALO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Manabí",
+      "canton": "Portoviejo",
+      "city": "Portoviejo",
+      "dial": "103.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 103.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radio.tramahosting.com/listen/radio_scandalo/radio.mp3",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 192,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-scandalo-portoviejo-2229a653adbe.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-scandalo-portoviejo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0368",
+      "name": "Sono Onda (Portoviejo)",
+      "registered_name": "RADIO SONO ONDA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Manabí",
+      "canton": "Portoviejo",
+      "city": "Portoviejo",
+      "dial": "99.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 99.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://usa3.lhdserver.es:8043/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/sono-onda-portoviejo-2e25f15d797b.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/sono-onda-portoviejo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0253",
+      "name": "Radio Cenepa FM Morona (Santiago)",
+      "registered_name": "RADIO CENEPA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Morona Santiago",
+      "canton": "Gualaquiza",
+      "city": "Gualaquiza",
+      "dial": "101.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 101.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radiohdstreaming.com/radio/8200/cenepa",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-cenepa-fm-morona-santiago-2a54fae98903.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-cenepa-fm-morona-santiago",
+      "notes": "El sitio de la emisora confirma la marca, el dial 101.3 y la sede Gualaquiza."
+    },
+    {
+      "id": "ec-rpm-2025-0532",
+      "name": "Radio Olímpica (Macas)",
+      "registered_name": "SISTEMA RADIAL OLIMPICA 97.7 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Morona Santiago",
+      "canton": "Morona",
+      "city": "Macas",
+      "dial": "97.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 97.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://ecuamedios.net/9314/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 36,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-olimpica-macas-6a49a4d084b5.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-olimpica-macas",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0703",
+      "name": "Radio Arcoiris",
+      "registered_name": "RADIO ARCOIRIS",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Napo",
+      "canton": "Tena",
+      "city": "Tena",
+      "dial": "107.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://securestream.radioshd.info:7073/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-arcoiris-25aab02fa77a.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-arcoiris",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0535",
+      "name": "Radio La Jungla",
+      "registered_name": "RADIO LA JUNGLA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Orellana",
+      "canton": "Francisco de Orellana",
+      "city": "El Coca",
+      "dial": "94.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://stream.zeno.fm/jhtzpui6hkwtv",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 42,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.radiojungla.com/",
+      "logo_url": "https://radios.ec/logos/radio-la-jungla-ad5045e41ac5.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-la-jungla",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0547",
+      "name": "Radio Super Tropicana (Puyo)",
+      "registered_name": "SUPERTROPICANA 105.9 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Pastaza",
+      "canton": "Pastaza",
+      "city": "Puyo",
+      "dial": "105.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://s47.myradiostream.com:15636/;",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 160,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.supertropicana.com.ec/",
+      "logo_url": "https://radios.ec/logos/radio-super-tropicana-puyo-098d9cde936c.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-super-tropicana-puyo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0159",
+      "name": "Cultura 100.9 FM (Quito)",
+      "registered_name": "CULTURA FM (100.9)",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Pichincha",
+      "canton": "Distrito Metropolitano de Quito",
+      "city": "Quito",
+      "dial": "100.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://grupomundodigital.com:8700/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://culturafmcce.com/",
+      "logo_url": "https://radios.ec/logos/cultura-100-9-fm-quito-399919044108.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/cultura-100-9-fm-quito",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0106",
+      "name": "Revista Informativa Democracia",
+      "registered_name": "DEMOCRACIA AM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Pichincha",
+      "canton": "Distrito Metropolitano de Quito",
+      "city": "Quito",
+      "dial": "920 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 920.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://streamingecuador.net:9048/radiodemocracia",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/revista-informativa-democracia-15f812f2bb20.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/revista-informativa-democracia",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0383",
+      "name": "Francisco Stereo",
+      "registered_name": "FRANCISCO STEREO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Pichincha",
+      "canton": "Distrito Metropolitano de Quito",
+      "city": "Quito",
+      "dial": "102.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 102.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://sonicpanel.zonaradio.net/8252/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 63,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/francisco-stereo-25f0f8cf8cd2.png",
+      "genres": [
+        "Urbano"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/francisco-stereo",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0584",
+      "name": "Hot 106 Radio (Quito)",
+      "registered_name": "HOT 106 RADIO FUEGO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Pichincha",
+      "canton": "Distrito Metropolitano de Quito",
+      "city": "Quito",
+      "dial": "106.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 106.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://vmi2260630.contaboserver.net/listen/hot106/live",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 192,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/hot-106-radio-quito-59ffbcd2135d.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/hot-106-radio-quito",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0441",
+      "name": "Radio Positiva 860 AM",
+      "registered_name": "POSITIVA AM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Pichincha",
+      "canton": "Distrito Metropolitano de Quito",
+      "city": "Quito",
+      "dial": "860 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 860.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://usa3.lhdserver.es:8187/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://positiva860am.com/",
+      "logo_url": "https://positiva860am.com/wp-content/uploads/2025/12/LOGO512.png",
+      "genres": [
+        "Deportes",
+        "Noticias"
+      ],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-positiva-860-am",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0131",
+      "name": "Radio Pública",
+      "registered_name": "PÚBLICA FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Pichincha",
+      "canton": "Distrito Metropolitano de Quito",
+      "city": "Quito",
+      "dial": "105.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 105.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://comep.radioca.st/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 224,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.publicafm.ec/",
+      "logo_url": "https://radios.ec/logos/radio-publica-93a4ac45f303.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-publica",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0407",
+      "name": "Radio Gitana (Quito)",
+      "registered_name": "RADIO GITANA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Pichincha",
+      "canton": "Distrito Metropolitano de Quito",
+      "city": "Quito",
+      "dial": "94.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 94.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://s7.yesstreaming.net:8078/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-gitana-quito-71c315c3dd35.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-gitana-quito",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0266",
+      "name": "Radio Latina",
+      "registered_name": "RADIO LATINA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Pichincha",
+      "canton": "Distrito Metropolitano de Quito",
+      "city": "Quito",
+      "dial": "88.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://usa3.lhdserver.es:8087/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiolatinaec.com/",
+      "logo_url": "https://radios.ec/logos/radio-latina-32578-44933d40c6c3.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-latina-32578",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0200",
+      "name": "Radio Festival",
+      "registered_name": "RADIO FESTIVAL FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Santo Domingo de Los Tsáchilas",
+      "canton": "Santo Domingo",
+      "city": "Santo Domingo",
+      "dial": "89.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://app.sonicpanelradio.com:8192/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 192,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-festival-64d0d6305b11.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-festival",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0354",
+      "name": "Radio La Jefa",
+      "registered_name": "RADIO LA JEFA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Santo Domingo de Los Tsáchilas",
+      "canton": "Santo Domingo",
+      "city": "Santo Domingo",
+      "dial": "91.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 91.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://sv70.ecuaradiotv.net:8000/lajefa",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-la-jefa-2700a067e89a.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-la-jefa",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0216",
+      "name": "Radio Megaestación",
+      "registered_name": "RADIO MEGAESTACIÓN",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Santo Domingo de Los Tsáchilas",
+      "canton": "Santo Domingo",
+      "city": "Santo Domingo",
+      "dial": "92.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://laradiossl.online:10235/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-megaestacion-debab730bedc.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-megaestacion",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0304",
+      "name": "Tu Radio",
+      "registered_name": "TU RADIO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Santo Domingo de Los Tsáchilas",
+      "canton": "Santo Domingo",
+      "city": "Santo Domingo",
+      "dial": "88.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://halo1.discovr.now/listen/tu889/play",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/tu-radio-5080cb54677a.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/tu-radio",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0564",
+      "name": "Radio Continental (Ambato)",
+      "registered_name": "CONTINENTAL",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "1320 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 1320.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://radio.kapchosting.com/8108/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-continental-ambato-57957b038c2e.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-continental-ambato",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0248",
+      "name": "La Nueva",
+      "registered_name": "LA NUEVA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "90.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 90.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radio.conectarservidor.com/8012/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/la-nueva-adea4deadbe3.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/la-nueva",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0305",
+      "name": "Radio Ambato",
+      "registered_name": "RADIO AMBATO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "930 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 930.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://rr5100.globalhost1.com:8140/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 192,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radioambato.com.ec/envivo/",
+      "logo_url": "https://radios.ec/logos/radio-ambato-afba326deffb.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-ambato",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0332",
+      "name": "Radio Bandida (Ambato)",
+      "registered_name": "RADIO BANDIDA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "89.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 89.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://sonicpanel.zonaradio.net:7059/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-bandida-ambato-4d77411170fb.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-bandida-ambato",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0105",
+      "name": "Radio Calidad",
+      "registered_name": "RADIO CALIDAD AM 1260",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "1260 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 1260.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://radio.kapchosting.com/8112/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiocalidadambato.com",
+      "logo_url": "https://radios.ec/logos/radio-calidad-19548f50a1b6.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-calidad",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0603",
+      "name": "Máxima Caracol Radio",
+      "registered_name": "RADIO CARACOL 91.3 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "91.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 91.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://rr5100.globalhost1.com:8122/stream",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiocaracolfm.com/",
+      "logo_url": "https://radios.ec/logos/maxima-caracol-radio-76f70a019569.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/maxima-caracol-radio",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0689",
+      "name": "Radio Centro Ambato",
+      "registered_name": "RADIO CENTRO FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "91.7 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 91.7,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://rr5100.globalhost1.com/8502/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiocentroambato.com/index.html",
+      "logo_url": "https://radios.ec/logos/radio-centro-ambato-d0c15da2d483.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-centro-ambato",
+      "notes": "Esta ficha es 91.7 FM. Radio Centro Ambato publica también una señal AM distinta."
+    },
+    {
+      "id": "ec-rpm-2025-0121",
+      "name": "Romance (Ambato)",
+      "registered_name": "RADIO ROMANCE 88.5 FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "88.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radio.kapchosting.com/8106/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://www.gruporadialcontinental.com/",
+      "logo_url": "https://radios.ec/logos/romance-ambato-d3bed4c48804.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/romance-ambato",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0638",
+      "name": "Radio Primicias de la Cultura",
+      "registered_name": "RADIO UNIVERSITARIA PRIMICIAS DE LA CULTURA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "104.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radio.cedia.org.ec/uta",
+      "alternate_stream_urls": [],
+      "codec": "MP3",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-primicias-de-la-cultura-590e3fe2372b.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-primicias-de-la-cultura",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0338",
+      "name": "Xtrema",
+      "registered_name": "RADIO XTREMA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "92.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 92.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radiostreaming.pro/8428/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://xtremafmecuador.com/",
+      "logo_url": "https://radios.ec/logos/xtrema-a9611a137201.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/xtrema",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0254",
+      "name": "Radio Retumba",
+      "registered_name": "RETUMBA FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "100.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://panel.innovatestream.pe:10839/stream/1/",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-retumba-bd9453a438aa.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-retumba",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0118",
+      "name": "Rumba (Ambato)",
+      "registered_name": "RUMBA STEREO FM",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "88.9 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 88.9,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://radio.kapchosting.com/8100/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/rumba-ambato-3b68b10d802b.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/rumba-ambato",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0569",
+      "name": "Radio Líder Chacana",
+      "registered_name": "TSB RADIO LIDER",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Ambato",
+      "city": "Ambato",
+      "dial": "1010 AM",
+      "frequencies": [
+        {
+          "band": "AM",
+          "value": 1010.0,
+          "unit": "kHz"
+        }
+      ],
+      "stream_url": "https://rr5100.globalhost1.com/8504/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-lider-chacana-7852a78ae7a0.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-lider-chacana",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0620",
+      "name": "Radio Oxígeno",
+      "registered_name": "OXIGENO",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Baños de Agua Santa",
+      "city": "Baños de Agua Santa",
+      "dial": "100.5 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.5,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://sonic.host-live.com/8384/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://fmoxigeno.click/",
+      "logo_url": "https://radios.ec/logos/radio-oxigeno-e822c381162e.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-oxigeno",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0434",
+      "name": "La Voz del Santuario (Ambato)",
+      "registered_name": "RADIO LA VOZ DEL SANTUARIO DE BAÑOS",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Tungurahua",
+      "canton": "Baños de Agua Santa",
+      "city": "Baños de Agua Santa",
+      "dial": "107.3 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 107.3,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://sonic.host-live.com/8304/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 128,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/la-voz-del-santuario-ambato-f163d29cb44b.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/la-voz-del-santuario-ambato",
+      "notes": "Señal 107.3 FM de La Voz del Santuario de Baños de Agua Santa, dentro de Tungurahua."
+    },
+    {
+      "id": "ec-rpm-2025-0457",
+      "name": "Radio La Única",
+      "registered_name": "LA UNICA",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Zamora Chinchipe",
+      "canton": "Yantzaza",
+      "city": "Yantzaza",
+      "dial": "100.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 100.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://ecuamedios.net/8016/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 32,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-la-unica-763b4bba8b53.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-la-unica",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0534",
+      "name": "Radio Integración (Zamora)",
+      "registered_name": "RADIO INTEGRACION",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Zamora Chinchipe",
+      "canton": "Zamora",
+      "city": "Zamora",
+      "dial": "104.1 FM",
+      "frequencies": [
+        {
+          "band": "FM",
+          "value": 104.1,
+          "unit": "MHz"
+        }
+      ],
+      "stream_url": "https://tuneinradi.online:8000/radio.mp3",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": null,
+      "logo_url": "https://radios.ec/logos/radio-integracion-zamora-5407c07fb18d.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-integracion-zamora",
+      "notes": null
+    },
+    {
+      "id": "ec-rpm-2025-0239",
+      "name": "Radio La Kariñosa FM",
+      "registered_name": "RADIO LA KARIÑOSA FM S.A",
+      "country_code": "EC",
+      "country": "Ecuador",
+      "province": "Zamora Chinchipe",
+      "canton": "Zamora",
+      "city": "Zamora",
+      "dial": null,
+      "frequencies": [],
+      "stream_url": "https://ecuamedios.net:8889/stream",
+      "alternate_stream_urls": [],
+      "codec": "AAC",
+      "bitrate_kbps": 64,
+      "stream_verified_at": "2026-12-02T23:12-05:00",
+      "homepage": "https://radiolakarinosa.com",
+      "logo_url": "https://radios.ec/logos/radio-la-karinosa-fm-2eadce94318b.png",
+      "genres": [],
+      "language": null,
+      "radio_browser_uuid": null,
+      "source_url": "https://radios.ec/radio-la-karinosa-fm",
+      "notes": null
+    }
+  ],
+  "updated_at": "2026-12-03T04:46:06+00:00"
+}
