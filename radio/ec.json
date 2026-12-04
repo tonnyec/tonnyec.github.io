@@ -28,12 +28,13 @@
       "bitrate_kbps": 112,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/la-ex-fm-cuenca-f47b606198cd.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0602.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/la-ex-fm-cuenca",
-      "notes": "La Ex FM y LAEXFM comparten marca, dial y sede."
+      "notes": "La Ex FM y LAEXFM comparten marca, dial y sede.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0602.webp"
     },
     {
       "id": "ec-rpm-2025-0570",
@@ -58,12 +59,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://cosmosir.net/index.html",
-      "logo_url": "https://radios.ec/logos/cosmos-cuenca-7900a788b299.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0570.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/cosmos-cuenca",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0570.webp"
     },
     {
       "id": "ec-rpm-2025-0309",
@@ -88,12 +90,13 @@
       "bitrate_kbps": 96,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-k1-4c44fd4da78e.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0309.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-k1",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0309.webp"
     },
     {
       "id": "ec-rpm-2025-0314",
@@ -118,12 +121,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiosonoondainternacional.com/",
-      "logo_url": "https://radios.ec/logos/sonoonda-internacional-4b4980d10988.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0314.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/sonoonda-internacional",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0314.webp"
     },
     {
       "id": "ec-rpm-2025-0372",
@@ -148,12 +152,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/vision-fm-5eee4797d8b4.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0372.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/vision-fm",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0372.webp"
     },
     {
       "id": "ec-rpm-2025-0308",
@@ -178,12 +183,13 @@
       "bitrate_kbps": 96,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/w-radio-ecuador-da247bf0ceaa.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0308.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/w-radio-ecuador",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0308.webp"
     },
     {
       "id": "ec-rpm-2025-0571",
@@ -208,12 +214,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/la-farra-estacion-f90ff825f518.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0571.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/la-farra-estacion",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0571.webp"
     },
     {
       "id": "ec-rpm-2025-0479",
@@ -238,12 +245,13 @@
       "bitrate_kbps": 96,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-condor-susudel-674c5bf71e76.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0479.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-condor-susudel",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0479.webp"
     },
     {
       "id": "ec-rpm-2025-0548",
@@ -268,12 +276,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/cbradio-c52746fac7b4.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0548.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/cbradio",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0548.webp"
     },
     {
       "id": "ec-rpm-2025-0256",
@@ -298,12 +307,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-guaranda-fm-4a253d3daa2b.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0256.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-guaranda-fm",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0256.webp"
     },
     {
       "id": "ec-rpm-2025-0134",
@@ -328,12 +338,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-altura-08c9632166c1.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0134.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-altura",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0134.webp"
     },
     {
       "id": "ec-rpm-2025-0373",
@@ -358,12 +369,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.radiomatiavi.com/",
-      "logo_url": "https://radios.ec/logos/radio-matiavi-guaranda-da092561e37b.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0373.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-matiavi-guaranda",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0373.webp"
     },
     {
       "id": "ec-rpm-2025-0353",
@@ -388,12 +400,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiospaziofm.com/",
-      "logo_url": "https://radios.ec/logos/spazio-san-miguel-620edaed860f.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0353.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/spazio-san-miguel",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0353.webp"
     },
     {
       "id": "ec-rpm-2025-0375",
@@ -418,12 +431,13 @@
       "bitrate_kbps": 320,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiosupers.com/",
-      "logo_url": "https://radios.ec/logos/radio-super-s-azogues-83a36203822e.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0375.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-super-s-azogues",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0375.webp"
     },
     {
       "id": "ec-rpm-2025-0421",
@@ -448,12 +462,13 @@
       "bitrate_kbps": 256,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.radiante977.com/",
-      "logo_url": "https://radios.ec/logos/97-7-fm-radiante-c75630e2a950.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0421.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/97-7-fm-radiante",
-      "notes": "La 97.7 tiene matriz que sirve a Biblián; la marca también se presenta como Cuenca."
+      "notes": "La 97.7 tiene matriz que sirve a Biblián; la marca también se presenta como Cuenca.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0421.webp"
     },
     {
       "id": "ec-rpm-2025-0643",
@@ -478,12 +493,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.radiolavozdeltambo893fm.com/",
-      "logo_url": "https://radios.ec/logos/la-voz-del-tambo-4f841dbe9559.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0643.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/la-voz-del-tambo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0643.webp"
     },
     {
       "id": "ec-rpm-2025-0190",
@@ -508,12 +524,13 @@
       "bitrate_kbps": 40,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.americaestereo.com/",
-      "logo_url": "https://radios.ec/logos/radio-america-estereo-tulcan-4f2d778ddaa6.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0190.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-america-estereo-tulcan",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0190.webp"
     },
     {
       "id": "ec-rpm-2025-0127",
@@ -538,12 +555,13 @@
       "bitrate_kbps": 96,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiotulcanfm.com",
-      "logo_url": "https://radios.ec/logos/radio-tulcan-fm-aa072e465b84.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0127.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-tulcan-fm",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0127.webp"
     },
     {
       "id": "ec-rpm-2025-0388",
@@ -568,12 +586,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-silveria-stereo-f5ea4fd2c0dc.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0388.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-silveria-stereo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0388.webp"
     },
     {
       "id": "ec-rpm-2025-0449",
@@ -598,12 +617,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radioelbuensembrador.webnode.es/",
-      "logo_url": "https://radios.ec/logos/el-buen-sembrador-san-guisel-alto-c41a45d02473.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0449.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/el-buen-sembrador-san-guisel-alto",
-      "notes": "El stream y la emisora se identifican como 100.1 FM; la ficha de Radios.ec dice 98.1."
+      "notes": "El stream y la emisora se identifican como 100.1 FM; la ficha de Radios.ec dice 98.1.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0449.webp"
     },
     {
       "id": "ec-rpm-2025-0298",
@@ -628,12 +648,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-primavera-fm-1f4ad3acd1ae.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0298.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-primavera-fm",
-      "notes": "El reproductor del sitio oficial de Pallatanga usa el mismo servidor y el mismo identificador 18434; 98.1 es el dial histórico."
+      "notes": "El reproductor del sitio oficial de Pallatanga usa el mismo servidor y el mismo identificador 18434; 98.1 es el dial histórico.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0298.webp"
     },
     {
       "id": "ec-rpm-2025-0476",
@@ -658,12 +679,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://lavozdeaiiech.org.ec/",
-      "logo_url": "https://radios.ec/logos/radio-la-voz-de-aiiech-riobamba-7e884209dff2.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0476.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-la-voz-de-aiiech-riobamba",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0476.webp"
     },
     {
       "id": "ec-rpm-2025-0310",
@@ -688,12 +710,13 @@
       "bitrate_kbps": 192,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.mundialfmriobamba.com",
-      "logo_url": "https://radios.ec/logos/mundial-d32026907c40.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0310.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/mundial",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0310.webp"
     },
     {
       "id": "ec-rpm-2025-0487",
@@ -718,12 +741,13 @@
       "bitrate_kbps": 320,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/la-oficial-c6b1c27670b9.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0487.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/la-oficial",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0487.webp"
     },
     {
       "id": "ec-rpm-2025-0246",
@@ -748,12 +772,13 @@
       "bitrate_kbps": 112,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.radiofutura-fm.com",
-      "logo_url": "https://radios.ec/logos/radio-futura-fm-8792fc2ac8f4.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0246.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-futura-fm",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0246.webp"
     },
     {
       "id": "ec-rpm-2025-0344",
@@ -778,12 +803,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://mgradiohola.com.ec/",
-      "logo_url": "https://radios.ec/logos/mg-radio-hola-riobamba-43b3af89a94c.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0344.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/mg-radio-hola-riobamba",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0344.webp"
     },
     {
       "id": "ec-rpm-2025-0693",
@@ -808,12 +834,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiooxigeno.ec",
-      "logo_url": "https://radios.ec/logos/oxigeno-fm-riobamba-71964d0c144a.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0693.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/oxigeno-fm-riobamba",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0693.webp"
     },
     {
       "id": "ec-rpm-2025-0130",
@@ -838,12 +865,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/stereo-familiar-riobamba-d1659b3a4ed1.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0130.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/stereo-familiar-riobamba",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0130.webp"
     },
     {
       "id": "ec-rpm-2025-0114",
@@ -868,12 +896,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-ternura-fm-7e45dd731c64.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0114.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-ternura-fm",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0114.webp"
     },
     {
       "id": "ec-rpm-2025-0184",
@@ -898,12 +927,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.radiotricolor-fm.com/",
-      "logo_url": "https://radios.ec/logos/radio-tricolor-fm-riobamba-e60f23f9bf05.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0184.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-tricolor-fm-riobamba",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0184.webp"
     },
     {
       "id": "ec-rpm-2025-0619",
@@ -928,12 +958,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/los-40-rio-02867f906638.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0619.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/los-40-rio",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0619.webp"
     },
     {
       "id": "ec-rpm-2025-0705",
@@ -958,12 +989,13 @@
       "bitrate_kbps": 48,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.stereobuenasnuevas.com/",
-      "logo_url": "https://radios.ec/logos/stereo-buenas-nuevas-919e44dd9145.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0705.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/stereo-buenas-nuevas",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0705.webp"
     },
     {
       "id": "ec-rpm-2025-0333",
@@ -988,12 +1020,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://colorstereo1053.com/",
-      "logo_url": "https://radios.ec/logos/radio-color-stereo-cotopaxi-29b145d5db8b.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0333.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-color-stereo-cotopaxi",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0333.webp"
     },
     {
       "id": "ec-rpm-2025-0384",
@@ -1018,12 +1051,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://cotopaxi.gob.ec/",
-      "logo_url": "https://radios.ec/logos/radio-cotopaxi-989e336e956b.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0384.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-cotopaxi",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0384.webp"
     },
     {
       "id": "ec-rpm-2025-0273",
@@ -1048,12 +1082,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-latacunga-12316d09aff0.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0273.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-latacunga",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0273.webp"
     },
     {
       "id": "ec-rpm-2025-0543",
@@ -1078,12 +1113,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-latina-e9225c0a0443.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0543.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-latina",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0543.webp"
     },
     {
       "id": "ec-rpm-2025-0461",
@@ -1108,12 +1144,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-estereo-san-miguel-b347823767eb.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0461.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-estereo-san-miguel",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0461.webp"
     },
     {
       "id": "ec-rpm-2025-0366",
@@ -1138,12 +1175,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-stereo-saquisili-e887aa69839c.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0366.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-stereo-saquisili",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0366.webp"
     },
     {
       "id": "ec-rpm-2025-0565",
@@ -1168,7 +1206,7 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-lluvia-0cd3466a5338.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0565.webp",
       "genres": [
         "Música Latina",
         "Tropical"
@@ -1176,7 +1214,8 @@
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-lluvia",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0565.webp"
     },
     {
       "id": "ec-rpm-2025-0597",
@@ -1201,12 +1240,13 @@
       "bitrate_kbps": 192,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-uno-94-3-fm-f970a140b9b5.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0597.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-uno-94-3-fm",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0597.webp"
     },
     {
       "id": "ec-rpm-2025-0550",
@@ -1231,12 +1271,13 @@
       "bitrate_kbps": 192,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://hmradiofuego.com/portal/",
-      "logo_url": "https://radios.ec/logos/radio-fuego-59315-c9469568f96e.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0550.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-fuego-59315",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0550.webp"
     },
     {
       "id": "ec-rpm-2025-0502",
@@ -1255,12 +1296,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-negra-latina-712e8894e0c5.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0502.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-negra-latina",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0502.webp"
     },
     {
       "id": "ec-rpm-2025-0685",
@@ -1285,12 +1327,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiosantacruzfm.com/",
-      "logo_url": "https://radios.ec/logos/radio-santa-cruz-b1a24637cc80.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0685.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-santa-cruz",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0685.webp"
     },
     {
       "id": "ec-rpm-2025-0612",
@@ -1315,12 +1358,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-burbuja-6002ea39d4bc.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0612.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-burbuja",
-      "notes": "El sitio de Radio Burbuja usa exactamente esta URL aunque el servidor anuncia Radio Super Romantica."
+      "notes": "El sitio de Radio Burbuja usa exactamente esta URL aunque el servidor anuncia Radio Super Romantica.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0612.webp"
     },
     {
       "id": "ec-rpm-2025-0180",
@@ -1345,12 +1389,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/kch-radio-7ee04119f6d3.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0180.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/kch-radio",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0180.webp"
     },
     {
       "id": "ec-rpm-2025-0335",
@@ -1375,12 +1420,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-morena-guayaquil-30e402d31cd3.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0335.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-morena-guayaquil",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0335.webp"
     },
     {
       "id": "ec-rpm-2025-0115",
@@ -1405,12 +1451,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/america-estereo-guayaquil-d1c8d6aa90e8.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0115.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/america-estereo-guayaquil",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0115.webp"
     },
     {
       "id": "ec-rpm-2025-0135",
@@ -1435,7 +1482,7 @@
       "bitrate_kbps": 96,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radioatalaya.net/",
-      "logo_url": "https://radios.ec/logos/atalaya-a3a553c7e21e.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0135.webp",
       "genres": [
         "Deportes",
         "Noticias"
@@ -1443,7 +1490,8 @@
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/atalaya",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0135.webp"
     },
     {
       "id": "ec-rpm-2025-0163",
@@ -1468,14 +1516,15 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiocentro.com.ec/",
-      "logo_url": "https://radios.ec/logos/radio-centro-fb88a833f8f1.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0163.webp",
       "genres": [
         "Noticias"
       ],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-centro",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0163.webp"
     },
     {
       "id": "ec-rpm-2025-0272",
@@ -1494,14 +1543,15 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://WWW.radiocity.com.ec",
-      "logo_url": "https://radios.ec/logos/radio-city-bee59626adb2.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0272.webp",
       "genres": [
         "Rock"
       ],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-city",
-      "notes": "Se excluyó el stream City FM Ecuador de Zeno y se usó otra señal que publica la ficha de Radio City Guayaquil."
+      "notes": "Se excluyó el stream City FM Ecuador de Zeno y se usó otra señal que publica la ficha de Radio City Guayaquil.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0272.webp"
     },
     {
       "id": "ec-rpm-2025-0673",
@@ -1526,14 +1576,15 @@
       "bitrate_kbps": 40,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-cristal-0f5c69165f0b.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0673.webp",
       "genres": [
         "Pop"
       ],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-cristal",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0673.webp"
     },
     {
       "id": "ec-rpm-2025-0360",
@@ -1558,12 +1609,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radioecuantena.com",
-      "logo_url": "https://radios.ec/logos/radio-ecuantena-am-guayaquil-d4289c95a5f6.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0360.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-ecuantena-am-guayaquil",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0360.webp"
     },
     {
       "id": "ec-rpm-2025-0339",
@@ -1588,12 +1640,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-estrella-guayaquil-2a2a320b22a4.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0339.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-estrella-guayaquil",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0339.webp"
     },
     {
       "id": "ec-rpm-2025-0337",
@@ -1618,7 +1671,7 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-fuego-d61504175b93.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0337.webp",
       "genres": [
         "Baladas",
         "Romántica"
@@ -1626,7 +1679,8 @@
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-fuego",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0337.webp"
     },
     {
       "id": "ec-rpm-2025-0595",
@@ -1651,12 +1705,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-hit-fm-095d1fabfee6.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0595.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-hit-fm",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0595.webp"
     },
     {
       "id": "ec-rpm-2025-0245",
@@ -1681,7 +1736,7 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/i99-radio-98-9-fm-guayaquil-e7d6076459bc.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0245.webp",
       "genres": [
         "Pop",
         "Música Latina",
@@ -1690,7 +1745,8 @@
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/i99-radio-98-9-fm-guayaquil",
-      "notes": "i99 y Radio Impacto FM comparten el dominio publicado en el RPM de junio."
+      "notes": "i99 y Radio Impacto FM comparten el dominio publicado en el RPM de junio.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0245.webp"
     },
     {
       "id": "ec-rpm-2025-0140",
@@ -1715,14 +1771,15 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/punto-rojo-5dd77d92b336.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0140.webp",
       "genres": [
         "Pop"
       ],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/punto-rojo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0140.webp"
     },
     {
       "id": "ec-rpm-2025-0326",
@@ -1747,12 +1804,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-r-bafd26954b23.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0326.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-r",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0326.webp"
     },
     {
       "id": "ec-rpm-2025-0147",
@@ -1777,7 +1835,7 @@
       "bitrate_kbps": 24,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiosucre.com.ec/",
-      "logo_url": "https://radios.ec/logos/radio-sucre-700am-116d8d2361ac.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0147.webp",
       "genres": [
         "Deportes",
         "Noticias"
@@ -1785,7 +1843,8 @@
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-sucre-700am",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0147.webp"
     },
     {
       "id": "ec-rpm-2025-0080",
@@ -1810,12 +1869,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-universal-guayaquil-e27361016424.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0080.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-universal-guayaquil",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0080.webp"
     },
     {
       "id": "ec-rpm-2025-0149",
@@ -1840,14 +1900,15 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.radioromance.com/",
-      "logo_url": "https://radios.ec/logos/radio-romance-0533e63e5824.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0149.webp",
       "genres": [
         "Baladas"
       ],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-romance",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0149.webp"
     },
     {
       "id": "ec-rpm-2025-0408",
@@ -1872,12 +1933,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.radiosonidox.com/",
-      "logo_url": "https://radios.ec/logos/radio-sonido-x-5633df7076b9.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0408.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-sonido-x",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0408.webp"
     },
     {
       "id": "ec-rpm-2025-0303",
@@ -1902,7 +1964,7 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-antena-3o-dd0db294c241.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0303.webp",
       "genres": [
         "Pop",
         "Urbano",
@@ -1911,7 +1973,8 @@
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-antena-3o",
-      "notes": "La ruta identifica Radio Antena 3. El RPM lista además Antena Península con frecuencia coincidente; se conservan como registros distintos."
+      "notes": "La ruta identifica Radio Antena 3. El RPM lista además Antena Península con frecuencia coincidente; se conservan como registros distintos.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0303.webp"
     },
     {
       "id": "ec-rpm-2025-0289",
@@ -1936,7 +1999,7 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/wq-radio-102-1-fm-730c6809b796.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0289.webp",
       "genres": [
         "Pop",
         "Música Latina",
@@ -1946,7 +2009,8 @@
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/wq-radio-102-1-fm",
-      "notes": "WQ Radio 102.1 cubre Guayaquil desde el área de Samborondón."
+      "notes": "WQ Radio 102.1 cubre Guayaquil desde el área de Samborondón.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0289.webp"
     },
     {
       "id": "ec-rpm-2025-0292",
@@ -1971,12 +2035,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/emisoras-gran-colombia-4ed878e94d14.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0292.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/emisoras-gran-colombia",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0292.webp"
     },
     {
       "id": "ec-rpm-2025-0154",
@@ -2001,12 +2066,13 @@
       "bitrate_kbps": 56,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/la-naranja-fm-ibarra-287246070ea7.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0154.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/la-naranja-fm-ibarra",
-      "notes": "El registro usa la marca anterior EXA - La Naranja."
+      "notes": "El registro usa la marca anterior EXA - La Naranja.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0154.webp"
     },
     {
       "id": "ec-rpm-2025-0208",
@@ -2031,12 +2097,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-alborada-ibarra-1d2ff22df337.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0208.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-alborada-ibarra",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0208.webp"
     },
     {
       "id": "ec-rpm-2025-0189",
@@ -2061,12 +2128,13 @@
       "bitrate_kbps": 40,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.americaestereo.com/",
-      "logo_url": "https://radios.ec/logos/america-estereo-ibarra-12eb7aec9ef9.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0189.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/america-estereo-ibarra",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0189.webp"
     },
     {
       "id": "ec-rpm-2025-0213",
@@ -2091,12 +2159,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiovocu.com/",
-      "logo_url": "https://radios.ec/logos/radio-vocu-ceeb3692dbdf.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0213.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-vocu",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0213.webp"
     },
     {
       "id": "ec-rpm-2025-0331",
@@ -2121,7 +2190,7 @@
       "bitrate_kbps": 192,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://cdn.radoxo.com/images/ecuador/radio-armonia-otavalo.webp?v=1791194402",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0331.webp",
       "genres": [
         "Romántica",
         "Éxitos",
@@ -2130,7 +2199,8 @@
       "language": "es",
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/armonia-fm-tulcan",
-      "notes": "El stream se identifica como Armonía 94.3 FM de Otavalo. Radios.ec lo tiene en la ficha de Tulcán 98.1."
+      "notes": "El stream se identifica como Armonía 94.3 FM de Otavalo. Radios.ec lo tiene en la ficha de Tulcán 98.1.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0331.webp"
     },
     {
       "id": "ec-rpm-2025-0139",
@@ -2155,12 +2225,13 @@
       "bitrate_kbps": 192,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-iluman-otavalo-134dfc3106d0.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0139.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-iluman-otavalo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0139.webp"
     },
     {
       "id": "ec-rpm-2025-0618",
@@ -2185,12 +2256,13 @@
       "bitrate_kbps": 112,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-cariamanga-6ac44db1d1f6.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0618.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-cariamanga",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0618.webp"
     },
     {
       "id": "ec-rpm-2025-0551",
@@ -2215,12 +2287,13 @@
       "bitrate_kbps": 96,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/ecuasur-fm-radio-loja-da1bb104da32.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0551.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/ecuasur-fm-radio-loja",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0551.webp"
     },
     {
       "id": "ec-rpm-2025-0462",
@@ -2245,12 +2318,13 @@
       "bitrate_kbps": 112,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-canaveral-7f21f810bc7b.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0462.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-canaveral",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0462.webp"
     },
     {
       "id": "ec-rpm-2025-0207",
@@ -2275,12 +2349,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-boqueron-catamayo-7245402100be.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0207.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-boqueron-catamayo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0207.webp"
     },
     {
       "id": "ec-rpm-2025-0417",
@@ -2305,12 +2380,13 @@
       "bitrate_kbps": 112,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-wg-milenio-catamayo-aed038f4dadb.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0417.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-wg-milenio-catamayo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0417.webp"
     },
     {
       "id": "ec-rpm-2025-0668",
@@ -2335,12 +2411,13 @@
       "bitrate_kbps": 96,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.kocodrilo.com/cgi-sys/suspendedpage.cgi",
-      "logo_url": "https://radios.ec/logos/kocodrilo-radio-0124e647546b.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0668.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/kocodrilo-radio",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0668.webp"
     },
     {
       "id": "ec-rpm-2025-0293",
@@ -2365,12 +2442,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-latidos-f8cb9843dfa2.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0293.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-latidos",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0293.webp"
     },
     {
       "id": "ec-rpm-2025-0181",
@@ -2395,12 +2473,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-hechicera-loja-1ff88e75ade9.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0181.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-hechicera-loja",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0181.webp"
     },
     {
       "id": "ec-rpm-2025-0365",
@@ -2425,12 +2504,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-loja-0cb88e37e389.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0365.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-loja",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0365.webp"
     },
     {
       "id": "ec-rpm-2025-0082",
@@ -2455,12 +2535,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://oeradio.org/",
-      "logo_url": "https://radios.ec/logos/radio-ondas-de-esperanza-loja-b5a13b568921.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0082.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-ondas-de-esperanza-loja",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0082.webp"
     },
     {
       "id": "ec-rpm-2025-0454",
@@ -2485,12 +2566,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-poder-f4ae198ea8b2.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0454.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-poder",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0454.webp"
     },
     {
       "id": "ec-rpm-2025-0222",
@@ -2515,12 +2597,13 @@
       "bitrate_kbps": 96,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-stereo-macara-7535e1acbb73.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0222.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-stereo-macara",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0222.webp"
     },
     {
       "id": "ec-rpm-2025-0677",
@@ -2545,12 +2628,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiofronterasur.com/",
-      "logo_url": "https://radios.ec/logos/radio-frontera-sur-saraguro-8e95df8b8fb8.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0677.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-frontera-sur-saraguro",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0677.webp"
     },
     {
       "id": "ec-rpm-2025-0683",
@@ -2575,12 +2659,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-libre-614e4827d11f.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0683.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-libre",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0683.webp"
     },
     {
       "id": "ec-rpm-2025-0325",
@@ -2605,12 +2690,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiofluminensefm.com/",
-      "logo_url": "https://radios.ec/logos/radio-fluminense-fm-babahoyo-85b15bc7b6e7.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0325.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-fluminense-fm-babahoyo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0325.webp"
     },
     {
       "id": "ec-rpm-2025-0658",
@@ -2635,12 +2721,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-ondas-del-rio-f4950d2a7cd7.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0658.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-ondas-del-rio",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0658.webp"
     },
     {
       "id": "ec-rpm-2025-0659",
@@ -2665,12 +2752,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-rey-4a8ad403680c.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0659.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-rey",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0659.webp"
     },
     {
       "id": "ec-rpm-2025-0675",
@@ -2695,12 +2783,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-viva-quevedo-63e0d019e17d.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0675.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-viva-quevedo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0675.webp"
     },
     {
       "id": "ec-rpm-2025-0088",
@@ -2725,12 +2814,13 @@
       "bitrate_kbps": 192,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/eco-fm-el-carmen-f4bde71639b9.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0088.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/eco-fm-el-carmen",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0088.webp"
     },
     {
       "id": "ec-rpm-2025-0448",
@@ -2755,12 +2845,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-contacto-43d18d70e1c4.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0448.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-contacto",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0448.webp"
     },
     {
       "id": "ec-rpm-2025-0230",
@@ -2785,12 +2876,13 @@
       "bitrate_kbps": 126,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiomarejada.com/",
-      "logo_url": "https://radios.ec/logos/radio-marejada-manta-e2d694d76bd7.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0230.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-marejada-manta",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0230.webp"
     },
     {
       "id": "ec-rpm-2025-0083",
@@ -2815,12 +2907,13 @@
       "bitrate_kbps": 224,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-vision-manabi-bfb135cadb11.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0083.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-vision-manabi",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0083.webp"
     },
     {
       "id": "ec-rpm-2025-0270",
@@ -2845,12 +2938,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/la-nueva-capital-portoviejo-d47d07b5bb53.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0270.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/la-nueva-capital-portoviejo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0270.webp"
     },
     {
       "id": "ec-rpm-2025-0297",
@@ -2875,12 +2969,13 @@
       "bitrate_kbps": 96,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiofarrafm.com/",
-      "logo_url": "https://radios.ec/logos/radio-farra-3d8a5ec827a6.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0297.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-farra",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0297.webp"
     },
     {
       "id": "ec-rpm-2025-0363",
@@ -2905,12 +3000,13 @@
       "bitrate_kbps": 192,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-scandalo-portoviejo-2229a653adbe.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0363.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-scandalo-portoviejo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0363.webp"
     },
     {
       "id": "ec-rpm-2025-0368",
@@ -2935,12 +3031,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/sono-onda-portoviejo-2e25f15d797b.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0368.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/sono-onda-portoviejo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0368.webp"
     },
     {
       "id": "ec-rpm-2025-0253",
@@ -2965,12 +3062,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-cenepa-fm-morona-santiago-2a54fae98903.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0253.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-cenepa-fm-morona-santiago",
-      "notes": "El sitio de la emisora confirma la marca, el dial 101.3 y la sede Gualaquiza."
+      "notes": "El sitio de la emisora confirma la marca, el dial 101.3 y la sede Gualaquiza.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0253.webp"
     },
     {
       "id": "ec-rpm-2025-0532",
@@ -2995,12 +3093,13 @@
       "bitrate_kbps": 36,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-olimpica-macas-6a49a4d084b5.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0532.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-olimpica-macas",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0532.webp"
     },
     {
       "id": "ec-rpm-2025-0703",
@@ -3025,12 +3124,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-arcoiris-25aab02fa77a.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0703.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-arcoiris",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0703.webp"
     },
     {
       "id": "ec-rpm-2025-0535",
@@ -3055,12 +3155,13 @@
       "bitrate_kbps": 42,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.radiojungla.com/",
-      "logo_url": "https://radios.ec/logos/radio-la-jungla-ad5045e41ac5.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0535.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-la-jungla",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0535.webp"
     },
     {
       "id": "ec-rpm-2025-0547",
@@ -3085,12 +3186,13 @@
       "bitrate_kbps": 160,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.supertropicana.com.ec/",
-      "logo_url": "https://radios.ec/logos/radio-super-tropicana-puyo-098d9cde936c.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0547.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-super-tropicana-puyo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0547.webp"
     },
     {
       "id": "ec-rpm-2025-0159",
@@ -3115,12 +3217,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://culturafmcce.com/",
-      "logo_url": "https://radios.ec/logos/cultura-100-9-fm-quito-399919044108.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0159.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/cultura-100-9-fm-quito",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0159.webp"
     },
     {
       "id": "ec-rpm-2025-0106",
@@ -3145,12 +3248,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/revista-informativa-democracia-15f812f2bb20.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0106.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/revista-informativa-democracia",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0106.webp"
     },
     {
       "id": "ec-rpm-2025-0383",
@@ -3175,14 +3279,15 @@
       "bitrate_kbps": 63,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/francisco-stereo-25f0f8cf8cd2.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0383.webp",
       "genres": [
         "Urbano"
       ],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/francisco-stereo",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0383.webp"
     },
     {
       "id": "ec-rpm-2025-0584",
@@ -3207,12 +3312,13 @@
       "bitrate_kbps": 192,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/hot-106-radio-quito-59ffbcd2135d.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0584.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/hot-106-radio-quito",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0584.webp"
     },
     {
       "id": "ec-rpm-2025-0441",
@@ -3237,7 +3343,7 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://positiva860am.com/",
-      "logo_url": "https://positiva860am.com/wp-content/uploads/2025/12/LOGO512.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0441.webp",
       "genres": [
         "Deportes",
         "Noticias"
@@ -3245,7 +3351,8 @@
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-positiva-860-am",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0441.webp"
     },
     {
       "id": "ec-rpm-2025-0131",
@@ -3270,12 +3377,13 @@
       "bitrate_kbps": 224,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.publicafm.ec/",
-      "logo_url": "https://radios.ec/logos/radio-publica-93a4ac45f303.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0131.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-publica",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0131.webp"
     },
     {
       "id": "ec-rpm-2025-0407",
@@ -3300,12 +3408,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-gitana-quito-71c315c3dd35.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0407.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-gitana-quito",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0407.webp"
     },
     {
       "id": "ec-rpm-2025-0266",
@@ -3330,12 +3439,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiolatinaec.com/",
-      "logo_url": "https://radios.ec/logos/radio-latina-32578-44933d40c6c3.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0266.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-latina-32578",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0266.webp"
     },
     {
       "id": "ec-rpm-2025-0200",
@@ -3360,12 +3470,13 @@
       "bitrate_kbps": 192,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-festival-64d0d6305b11.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0200.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-festival",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0200.webp"
     },
     {
       "id": "ec-rpm-2025-0354",
@@ -3390,12 +3501,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-la-jefa-2700a067e89a.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0354.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-la-jefa",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0354.webp"
     },
     {
       "id": "ec-rpm-2025-0216",
@@ -3420,12 +3532,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-megaestacion-debab730bedc.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0216.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-megaestacion",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0216.webp"
     },
     {
       "id": "ec-rpm-2025-0304",
@@ -3450,12 +3563,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/tu-radio-5080cb54677a.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0304.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/tu-radio",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0304.webp"
     },
     {
       "id": "ec-rpm-2025-0564",
@@ -3480,12 +3594,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-continental-ambato-57957b038c2e.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0564.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-continental-ambato",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0564.webp"
     },
     {
       "id": "ec-rpm-2025-0248",
@@ -3510,12 +3625,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/la-nueva-adea4deadbe3.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0248.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/la-nueva",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0248.webp"
     },
     {
       "id": "ec-rpm-2025-0305",
@@ -3540,12 +3656,13 @@
       "bitrate_kbps": 192,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radioambato.com.ec/envivo/",
-      "logo_url": "https://radios.ec/logos/radio-ambato-afba326deffb.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0305.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-ambato",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0305.webp"
     },
     {
       "id": "ec-rpm-2025-0332",
@@ -3570,12 +3687,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-bandida-ambato-4d77411170fb.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0332.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-bandida-ambato",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0332.webp"
     },
     {
       "id": "ec-rpm-2025-0105",
@@ -3600,12 +3718,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiocalidadambato.com",
-      "logo_url": "https://radios.ec/logos/radio-calidad-19548f50a1b6.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0105.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-calidad",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0105.webp"
     },
     {
       "id": "ec-rpm-2025-0603",
@@ -3630,12 +3749,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiocaracolfm.com/",
-      "logo_url": "https://radios.ec/logos/maxima-caracol-radio-76f70a019569.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0603.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/maxima-caracol-radio",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0603.webp"
     },
     {
       "id": "ec-rpm-2025-0689",
@@ -3660,12 +3780,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiocentroambato.com/index.html",
-      "logo_url": "https://radios.ec/logos/radio-centro-ambato-d0c15da2d483.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0689.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-centro-ambato",
-      "notes": "Esta ficha es 91.7 FM. Radio Centro Ambato publica también una señal AM distinta."
+      "notes": "Esta ficha es 91.7 FM. Radio Centro Ambato publica también una señal AM distinta.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0689.webp"
     },
     {
       "id": "ec-rpm-2025-0121",
@@ -3690,12 +3811,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://www.gruporadialcontinental.com/",
-      "logo_url": "https://radios.ec/logos/romance-ambato-d3bed4c48804.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0121.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/romance-ambato",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0121.webp"
     },
     {
       "id": "ec-rpm-2025-0638",
@@ -3720,12 +3842,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-primicias-de-la-cultura-590e3fe2372b.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0638.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-primicias-de-la-cultura",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0638.webp"
     },
     {
       "id": "ec-rpm-2025-0338",
@@ -3750,12 +3873,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://xtremafmecuador.com/",
-      "logo_url": "https://radios.ec/logos/xtrema-a9611a137201.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0338.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/xtrema",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0338.webp"
     },
     {
       "id": "ec-rpm-2025-0254",
@@ -3780,12 +3904,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-retumba-bd9453a438aa.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0254.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-retumba",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0254.webp"
     },
     {
       "id": "ec-rpm-2025-0118",
@@ -3810,12 +3935,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/rumba-ambato-3b68b10d802b.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0118.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/rumba-ambato",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0118.webp"
     },
     {
       "id": "ec-rpm-2025-0569",
@@ -3840,12 +3966,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-lider-chacana-7852a78ae7a0.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0569.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-lider-chacana",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0569.webp"
     },
     {
       "id": "ec-rpm-2025-0620",
@@ -3870,12 +3997,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://fmoxigeno.click/",
-      "logo_url": "https://radios.ec/logos/radio-oxigeno-e822c381162e.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0620.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-oxigeno",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0620.webp"
     },
     {
       "id": "ec-rpm-2025-0434",
@@ -3900,12 +4028,13 @@
       "bitrate_kbps": 128,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/la-voz-del-santuario-ambato-f163d29cb44b.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0434.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/la-voz-del-santuario-ambato",
-      "notes": "Señal 107.3 FM de La Voz del Santuario de Baños de Agua Santa, dentro de Tungurahua."
+      "notes": "Señal 107.3 FM de La Voz del Santuario de Baños de Agua Santa, dentro de Tungurahua.",
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0434.webp"
     },
     {
       "id": "ec-rpm-2025-0457",
@@ -3930,12 +4059,13 @@
       "bitrate_kbps": 32,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-la-unica-763b4bba8b53.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0457.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-la-unica",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0457.webp"
     },
     {
       "id": "ec-rpm-2025-0534",
@@ -3960,12 +4090,13 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": null,
-      "logo_url": "https://radios.ec/logos/radio-integracion-zamora-5407c07fb18d.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0534.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-integracion-zamora",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0534.webp"
     },
     {
       "id": "ec-rpm-2025-0239",
@@ -3984,13 +4115,14 @@
       "bitrate_kbps": 64,
       "stream_verified_at": "2026-12-02T23:12-05:00",
       "homepage": "https://radiolakarinosa.com",
-      "logo_url": "https://radios.ec/logos/radio-la-karinosa-fm-2eadce94318b.png",
+      "logo_url": "https://tonnyec.github.io/radio/cover/ec-rpm-2025-0239.webp",
       "genres": [],
       "language": null,
       "radio_browser_uuid": null,
       "source_url": "https://radios.ec/radio-la-karinosa-fm",
-      "notes": null
+      "notes": null,
+      "logo_thumbnail_url": "https://tonnyec.github.io/radio/cover/thumb/ec-rpm-2025-0239.webp"
     }
   ],
-  "updated_at": "2026-12-03T04:46:06+00:00"
+  "updated_at": "2026-12-03T16:46:40+00:00"
 }
